@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ЗЁРНО — спешелти-кофейня на Покровке</title>
+  <meta name="description" content="Своя обжарка, свежая выпечка и тихий уголок в центре Москвы. Кофейня «Зёрно» на Покровке, 17.">
+  <meta name="theme-color" content="#2A1C14">
+  <meta property="og:title" content="ЗЁРНО — кофейня на Покровке">
+  <meta property="og:description" content="Своя обжарка, выпечка из печи и место, где никуда не спешат.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232A1C14'/%3E%3Cellipse cx='16' cy='16' rx='7' ry='10' transform='rotate(35 16 16)' fill='%23F5EEE3'/%3E%3Cpath d='M11 9c5 3 6 10 10 14' stroke='%232A1C14' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Prata&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<div class="grain" aria-hidden="true"></div>
+
+<svg class="svg-defs" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h16M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+      <path d="M6 18 18 6M8 6h10v10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24">
+      <path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-bean" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="12" rx="6.4" ry="9.4" transform="rotate(35 12 12)" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M8.3 6.9c3.9 2.3 4.6 7.9 7.4 10.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-croissant" viewBox="0 0 24 24">
+      <path d="M3 15.5c1.3-4.6 4.6-8 9-8s7.7 3.4 9 8c-1.9.8-3.4.2-4.8-.8-1.2-.9-2.6-1.3-4.2-1.3s-3 .4-4.2 1.3c-1.4 1-2.9 1.6-4.8.8Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M9.2 8.3c.4 2.1.3 4.2-.6 6M14.8 8.3c-.4 2.1-.3 4.2.6 6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24">
+      <path d="M3.5 9.5a13 13 0 0 1 17 0M6.5 13a8.5 8.5 0 0 1 11 0M9.5 16.4a4 4 0 0 1 5 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      <circle cx="12" cy="19.3" r="1.3" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24">
+      <path d="M12 20.2S3.8 15.4 3.8 9.4A4.6 4.6 0 0 1 12 6.3a4.6 4.6 0 0 1 8.2 3.1c0 6-8.2 10.8-8.2 10.8Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24">
+      <path d="M5 8.5h11v5.6a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V8.5Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M16 10.5h1.7a2.8 2.8 0 0 1 0 5.6H16M7.5 4.5c.8.8.8 1.7 0 2.5M11 4c.8.9.8 1.9 0 2.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24">
+      <path d="M7.3 3.8 9.6 8 7.9 9.9a15 15 0 0 0 6.2 6.2l1.9-1.7 4.2 2.3-.7 2.6c-.3 1-1.2 1.6-2.2 1.5C10.7 20.2 3.8 13.3 3.1 6.7c-.1-1 .5-1.9 1.5-2.2l2.7-.7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      <circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <rect x="3.2" y="5.5" width="17.6" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="m4.5 7 7.5 6 7.5-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m5 12.5 4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24">
+      <path d="M4 8h16M4 16h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24">
+      <path d="m21 4.5-3.2 15c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.4 13.4 1.6 12c-1-.3-1-1 .2-1.5L19.9 3.4c.9-.3 1.6.2 1.1 1.1Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-vk" viewBox="0 0 24 24">
+      <path d="M3 8h3.2c.2 2.8 1.3 4.9 2.8 5.8V8h3v4.3c1.4-.2 2.7-1.5 3.2-4.3h3c-.4 3-2.1 5.1-3.4 5.9 1.5.7 3.4 2.5 4.2 5.1h-3.3c-.6-1.8-1.8-3.2-3.7-3.4V19h-.4C6.7 19 3.7 14.8 3 8Z" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="Зёрно — на главную">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 44 44" fill="none">
+          <circle cx="22" cy="22" r="21" stroke="currentColor" stroke-width="1.5"/>
+          <ellipse cx="22" cy="22" rx="8.4" ry="12.8" transform="rotate(35 22 22)" fill="currentColor"/>
+          <path d="M16.6 14.6c4.4 2.9 5.4 9.8 9.3 13.7" stroke="var(--cream)" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="logo-text">ЗЁРНО<small>coffee &amp; bakery</small></span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#about">О нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#space">Атмосфера</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+74951201808">+7 (495) 120-18-08</a>
+      <a class="btn btn--dark btn--small header-cta" href="#booking">Забронировать</a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <nav aria-label="Мобильная навигация">
+    <a class="m-link" href="#about"><span>О нас</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    <a class="m-link" href="#menu"><span>Меню</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    <a class="m-link" href="#space"><span>Атмосфера</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    <a class="m-link" href="#reviews"><span>Отзывы</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    <a class="m-link" href="#contacts"><span>Контакты</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+  </nav>
+  <div class="m-menu-footer">
+    <a class="m-phone" href="tel:+74951201808">+7 (495) 120-18-08</a>
+    <p>Покровка, 17 · ежедневно с 8:00</p>
+    <a class="btn btn--light" href="#booking">Забронировать столик</a>
+  </div>
+</div>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Спешелти-кофейня на Покровке</p>
+        <h1>Здесь пахнет<br><span class="h1-accent">утром<svg class="h1-underline" viewBox="0 0 220 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12C40 5 88 3 118 6c30 3 65 6 99 1" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></span></h1>
+        <p class="hero-lead">Своя обжарка, выпечка из печи и тихий уголок в центре Москвы, где можно никуда не спешить.</p>
+        <div class="hero-actions">
+          <a class="btn btn--dark" href="#menu">Смотреть меню<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          <a class="btn btn--outline" href="#booking">Забронировать столик</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>4,9</dt><dd>рейтинг гостей</dd></div>
+          <div><dt>2018</dt><dd>год основания</dd></div>
+          <div><dt>8:00</dt><dd>открываемся</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-art-wrap">
+        <div class="hero-art">
+          <svg class="hero-svg" viewBox="0 0 560 680" fill="none" aria-hidden="true">
+            <defs>
+              <radialGradient id="heroGlow" cx="50%" cy="45%" r="55%">
+                <stop offset="0" stop-color="#D08A4A" stop-opacity=".55"/>
+                <stop offset="1" stop-color="#D08A4A" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="cupGrad" x1="180" y1="336" x2="390" y2="540" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FBF5EA"/><stop offset="1" stop-color="#E3D1B7"/>
+              </linearGradient>
+              <linearGradient id="saucerGrad" x1="100" y1="530" x2="460" y2="580" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F3E8D8"/><stop offset="1" stop-color="#D8C1A4"/>
+              </linearGradient>
+              <linearGradient id="coffeeGrad" x1="190" y1="320" x2="370" y2="352" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#4A2A18"/><stop offset="1" stop-color="#28150C"/>
+              </linearGradient>
+            </defs>
+            <circle cx="280" cy="380" r="235" fill="url(#heroGlow)"/>
+            <circle cx="280" cy="360" r="186" fill="#B96F38"/>
+            <circle cx="280" cy="360" r="186" fill="url(#heroGlow)" opacity=".65"/>
+            <circle cx="280" cy="360" r="226" stroke="#F5EEE3" stroke-opacity=".18" stroke-dasharray="2 10" stroke-width="1.5"/>
+
+            <g fill="#7A4526">
+              <g transform="translate(92 486) rotate(-28)"><ellipse rx="15" ry="21"/><path d="M0 -16c5 10 5 22 0 32" stroke="#E8D8C0" stroke-width="2" fill="none"/></g>
+              <g transform="translate(452 498) rotate(24)"><ellipse rx="14" ry="20"/><path d="M0 -15c5 9 5 21 0 30" stroke="#E8D8C0" stroke-width="2" fill="none"/></g>
+              <g transform="translate(462 300) rotate(55)"><ellipse rx="11" ry="16"/><path d="M0 -12c4 8 4 16 0 24" stroke="#E8D8C0" stroke-width="1.6" fill="none"/></g>
+            </g>
+
+            <ellipse cx="280" cy="568" rx="202" ry="30" fill="#120A06" opacity=".35"/>
+            <ellipse cx="280" cy="546" rx="206" ry="34" fill="url(#saucerGrad)"/>
+            <ellipse cx="280" cy="538" rx="206" ry="34" fill="#F7EFE2"/>
+            <ellipse cx="280" cy="538" rx="150" ry="22" fill="#E8D8C0" opacity=".7"/>
+
+            <path d="M172 336h216l-16 158c-3 30-27 52-57 52h-70c-30 0-54-22-57-52z" fill="url(#cupGrad)"/>
+            <path d="M388 336l-16 158c-3 30-27 52-57 52h-18c20-8 33-27 35-52l15-158z" fill="#D6C1A4" opacity=".5"/>
+
+            <path d="M388 374c46-2 68 18 64 48-4 30-34 46-70 42" stroke="#D8C1A4" stroke-width="24" stroke-linecap="round"/>
+            <path d="M388 370c46-2 68 18 64 48-4 30-34 46-70 42" stroke="#F1E4D1" stroke-width="20" stroke-linecap="round"/>
+
+            <ellipse cx="280" cy="336" rx="108" ry="21" fill="#FBF6EC"/>
+            <ellipse cx="280" cy="336" rx="96" ry="16" fill="url(#coffeeGrad)"/>
+            <ellipse cx="266" cy="332" rx="48" ry="7" fill="#8A5631" opacity=".5"/>
+            <ellipse cx="250" cy="329" rx="17" ry="3" fill="#C08A5B" opacity=".55"/>
+
+            <g transform="translate(280 450)" fill="#B96F38">
+              <ellipse rx="12" ry="17" transform="rotate(35)"/>
+              <path d="M-6.5 -12C-1 -4-1 4-6.5 12" stroke="#F7EFE2" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+            </g>
+
+            <g stroke="#F5EEE3" stroke-width="5" stroke-linecap="round" opacity=".45">
+              <path class="steam s1" d="M235 300c-18-24 18-34 0-62-14-22 8-32 0-48"/>
+              <path class="steam s2" d="M280 292c-18-26 18-36 0-66-14-24 10-34 0-52"/>
+              <path class="steam s3" d="M325 300c-18-24 18-34 0-62-14-22 8-32 0-48"/>
+            </g>
+
+            <g transform="rotate(16 420 556)">
+              <ellipse cx="420" cy="556" rx="22" ry="12" fill="#F7EFE2"/>
+              <ellipse cx="420" cy="556" rx="15" ry="7.5" fill="#DCC7AB"/>
+              <rect x="438" y="552" width="88" height="8" rx="4" fill="#F7EFE2"/>
+            </g>
+          </svg>
+          <p class="hero-art-caption">Свежая обжарка · каждую неделю</p>
+        </div>
+
+        <div class="bean-card">
+          <p class="bean-card-label">Зерно недели</p>
+          <h2>Эфиопия Гуджи</h2>
+          <p>Жасмин · персик · мёд</p>
+          <span class="bean-card-price">Фильтр — 350 ₽</span>
+        </div>
+
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <defs><path id="sealPath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+            <circle cx="60" cy="60" r="58" fill="#F5EEE3"/>
+            <circle cx="60" cy="60" r="51" fill="none" stroke="#B96F38" stroke-width="1" stroke-dasharray="2 4"/>
+            <text fill="#2A1C14" font-family="Manrope, sans-serif" font-size="8.2" font-weight="700" letter-spacing="2.1">
+              <textPath href="#sealPath">ZERNO · SPECIALTY COFFEE · С 2018 · МОСКВА ·</textPath>
+            </text>
+            <path d="M60 45v30M45 60h30M49.5 49.5l21 21M70.5 49.5l-21 21" stroke="#B96F38" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="container hero-bottom">
+      <a class="scroll-hint" href="#about"><span>Листайте</span><i></i></a>
+      <p class="hero-side-note">Specialty coffee · Moscow</p>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>Своя обжарка</span><svg class="icon"><use href="#i-bean"/></svg>
+        <span>Свежая выпечка</span><svg class="icon"><use href="#i-bean"/></svg>
+        <span>Завтраки весь день</span><svg class="icon"><use href="#i-bean"/></svg>
+        <span>Можно с собаками</span><svg class="icon"><use href="#i-bean"/></svg>
+        <span>Спешелти-кофе</span><svg class="icon"><use href="#i-bean"/></svg>
+      </div>
+      <div class="marquee-group">
+        <span>Своя обжарка</span><svg class="icon"><use href="#i-bean"/></svg>
+        <span>Свежая выпечка</span><svg class="icon"><use href="#i-bean"/></svg>
+        <span>Завтраки весь день</span><svg class="icon"><use href="#i-bean"/></svg>
+        <span>Можно с собаками</span><svg class="icon"><use href="#i-bean"/></svg>
+        <span>Спешелти-кофе</span><svg class="icon"><use href="#i-bean"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-visual reveal">
+        <figure class="about-figure">
+          <div class="about-frame">
+            <svg viewBox="0 0 720 540" role="img" aria-label="Фасад кофейни «Зёрно» с полосатым навесом и тёплыми окнами">
+              <defs>
+                <linearGradient id="sfSky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#F4E8D6"/><stop offset="1" stop-color="#E6D0B1"/></linearGradient>
+                <linearGradient id="sfFacade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#48543D"/><stop offset="1" stop-color="#363F2D"/></linearGradient>
+                <linearGradient id="sfWindow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#F8D593"/><stop offset="1" stop-color="#E7A958"/></linearGradient>
+              </defs>
+              <rect width="720" height="540" fill="url(#sfSky)"/>
+              <circle cx="612" cy="92" r="46" fill="#EAB66C" opacity=".55"/>
+              <path d="M0 230h55v-58h52v58h38v-88h64v88h44v-42h50v42H0Z" fill="#D8C2A3" opacity=".6"/>
+              <rect y="442" width="720" height="98" fill="#D8C3A5"/>
+              <path d="M0 442h720" stroke="#B89C78" stroke-width="2"/>
+
+              <rect x="78" y="98" width="564" height="344" fill="url(#sfFacade)"/>
+              <rect x="58" y="84" width="604" height="24" rx="4" fill="#2C3527"/>
+              <rect x="70" y="108" width="580" height="10" fill="#252D21" opacity=".55"/>
+
+              <rect x="210" y="128" width="300" height="68" rx="6" fill="#241812"/>
+              <text x="360" y="172" text-anchor="middle" font-family="Prata, Georgia, serif" font-size="36" letter-spacing="9" fill="#F5EEE3">ЗЁРНО</text>
+              <text x="360" y="188" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="7.5" font-weight="700" letter-spacing="4.5" fill="#C07A3E">COFFEE &amp; BAKERY</text>
+
+              <g>
+                <rect x="120" y="208" width="480" height="42" fill="#F5EEE3"/>
+                <g fill="#B5623A">
+                  <rect x="120" y="208" width="48" height="42"/><rect x="216" y="208" width="48" height="42"/><rect x="312" y="208" width="48" height="42"/><rect x="408" y="208" width="48" height="42"/><rect x="504" y="208" width="48" height="42"/>
+                  <circle cx="144" cy="250" r="24"/><circle cx="240" cy="250" r="24"/><circle cx="336" cy="250" r="24"/><circle cx="432" cy="250" r="24"/><circle cx="528" cy="250" r="24"/>
+                </g>
+                <g fill="#F5EEE3">
+                  <circle cx="192" cy="250" r="24"/><circle cx="288" cy="250" r="24"/><circle cx="384" cy="250" r="24"/><circle cx="480" cy="250" r="24"/><circle cx="576" cy="250" r="24"/>
+                </g>
+                <rect x="120" y="208" width="480" height="6" fill="#2C3527" opacity=".5"/>
+              </g>
+
+              <ellipse cx="270" cy="470" rx="200" ry="26" fill="#F4C77E" opacity=".2"/>
+
+              <g>
+                <rect x="128" y="286" width="180" height="156" fill="url(#sfWindow)" stroke="#F5EEE3" stroke-width="6"/>
+                <path d="M218 286v156M128 366h180" stroke="#F5EEE3" stroke-width="4"/>
+                <path d="M168 286v34M268 286v34" stroke="#3A3026" stroke-width="2"/>
+                <path d="M156 320h24l-5 12h-14zM256 320h24l-5 12h-14z" fill="#3A3026"/>
+                <path d="M150 406h120" stroke="#3A3026" stroke-width="5" stroke-linecap="round"/>
+                <path d="M166 406v22M254 406v22" stroke="#3A3026" stroke-width="4"/>
+                <rect x="204" y="392" width="20" height="14" rx="3" fill="#3A3026"/>
+              </g>
+
+              <g>
+                <rect x="412" y="286" width="180" height="156" fill="url(#sfWindow)" stroke="#F5EEE3" stroke-width="6"/>
+                <path d="M502 286v156M412 366h180" stroke="#F5EEE3" stroke-width="4"/>
+                <path d="M452 286v34M552 286v34" stroke="#3A3026" stroke-width="2"/>
+                <path d="M440 320h24l-5 12h-14zM540 320h24l-5 12h-14z" fill="#3A3026"/>
+                <path d="M438 408h130" stroke="#3A3026" stroke-width="5" stroke-linecap="round"/>
+                <path d="M456 408v20M550 408v20" stroke="#3A3026" stroke-width="4"/>
+                <ellipse cx="520" cy="394" rx="22" ry="7" fill="#3A3026"/>
+                <path d="M510 394v-14h20v14" fill="#3A3026"/>
+              </g>
+
+              <g>
+                <rect x="324" y="286" width="72" height="156" fill="#C98B4B" stroke="#F5EEE3" stroke-width="6"/>
+                <rect x="332" y="294" width="56" height="98" fill="url(#sfWindow)"/>
+                <circle cx="380" cy="376" r="4" fill="#F5EEE3"/>
+                <rect x="344" y="312" width="32" height="18" rx="3" fill="#241812"/>
+                <text x="360" y="325" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="8" font-weight="800" letter-spacing="1.5" fill="#F5EEE3">OPEN</text>
+              </g>
+
+              <rect x="314" y="438" width="92" height="10" rx="3" fill="#C9B08F"/>
+
+              <g>
+                <path d="M52 442h48l-7 54H59z" fill="#B5623A"/>
+                <path d="M76 444c-4-30-20-48-36-56 20 0 34 14 40 36 4-26 16-44 34-52-8 22-12 44-10 72z" fill="#5E734F"/>
+                <path d="M76 438c-2-18 4-34 16-46-4 18-4 32-2 46z" fill="#73895F"/>
+              </g>
+
+              <g>
+                <rect x="650" y="468" width="46" height="60" rx="4" fill="#241812" transform="rotate(4 673 498)"/>
+                <path d="M656 472l14 54M690 470l-10 58" fill="none" stroke="#3A2A1E" stroke-width="4" stroke-linecap="round"/>
+                <ellipse cx="675" cy="496" rx="8" ry="11" transform="rotate(35 675 496)" fill="#C98B4B"/>
+                <path d="M671 489c3 4 4 9 8 13" stroke="#241812" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </div>
+          <figcaption>Покровка, 17 — наш дом с 2018 года</figcaption>
+        </figure>
+      </div>
+
+      <div class="about-copy reveal" data-delay="1">
+        <p class="section-label">01 — О нас</p>
+        <h2>Маленькая кофейня с большим характером</h2>
+        <p>Мы открылись в 2018 году с одним эспрессо-аппаратом и большой любовью к делу. Сегодня сами обжариваем зерно небольшими партиями, печём круассаны каждое утро и знаем постоянных гостей по имени — и по любимому напитку.</p>
+        <p>«Зёрно» — это не про «быстро выпить кофе». Это про пять минут тишины, тёплую чашку и разговор, который случается сам собой.</p>
+        <div class="features">
+          <div class="feature">
+            <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-bean"/></svg></span>
+            <div><h3>Своя обжарка</h3><p>Микролоты из Эфиопии, Кении и Колумбии. Обжариваем каждую неделю.</p></div>
+          </div>
+          <div class="feature">
+            <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-croissant"/></svg></span>
+            <div><h3>Печём сами</h3><p>Круассаны, синнабоны и брауни — из печи к открытию.</p></div>
+          </div>
+          <div class="feature">
+            <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg></span>
+            <div><h3>Без спешки</h3><p>Розетки, wi-fi и место, где можно остаться на пару часов.</p></div>
+          </div>
+          <div class="feature">
+            <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></span>
+            <div><h3>Собакам рады</h3><p>Миска с водой и печенье для хвостатых гостей.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="menu-top">
+        <div class="section-head reveal">
+          <p class="section-label">02 — Меню</p>
+          <h2>Просто, честно<br>и очень вкусно</h2>
+        </div>
+        <p class="menu-intro reveal" data-delay="1">Меню меняется вместе с сезоном. Если не знаете, что выбрать, — спросите бариста: подскажем зерно, способ заваривания и что взять к кофе.</p>
+      </div>
+
+      <div class="bean-banner reveal">
+        <div class="bean-banner-copy">
+          <span class="tag">Зерно недели</span>
+          <h3>Эфиопия Гуджи</h3>
+          <p>Натуральная обработка. Жасмин, персик и мёд в каждой чашке. Попробуйте в фильтре, эспрессо или как колд брю.</p>
+        </div>
+        <div class="bean-banner-art" aria-hidden="true">
+          <svg viewBox="0 0 240 240" fill="none">
+            <circle cx="120" cy="120" r="112" stroke="#C07A3E" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="3 8"/>
+            <circle cx="120" cy="120" r="88" fill="#332216"/>
+            <path d="M88 182c8-44 28-84 68-112" stroke="#C07A3E" stroke-width="3" stroke-linecap="round"/>
+            <path d="M104 150c-26-2-40-16-44-38 24 2 40 14 44 38Z" fill="#6E7A5A"/>
+            <path d="M126 118c-2-26 10-44 32-52-2 24-12 42-32 52Z" fill="#7C8A66"/>
+            <path d="M140 96c22 2 38 16 42 38-24-2-38-14-42-38Z" fill="#6E7A5A"/>
+            <path d="M112 138c22 4 34 18 36 40-22-4-34-16-36-40Z" fill="#7C8A66"/>
+            <g fill="#B96F38">
+              <g transform="translate(96 190) rotate(-24)"><ellipse rx="11" ry="15"/><path d="M0-11c3 7 3 15 0 22" stroke="#F5EEE3" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+              <g transform="translate(126 192) rotate(16)"><ellipse rx="11" ry="15"/><path d="M0-11c3 7 3 15 0 22" stroke="#F5EEE3" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+            </g>
+            <path d="M170 64v14M163 71h14" stroke="#F5EEE3" stroke-width="1.5" stroke-linecap="round" opacity=".7"/>
+            <circle cx="56" cy="86" r="2.5" fill="#C07A3E"/>
+          </svg>
+        </div>
+        <div class="bean-banner-price">
+          <span>Фильтр V60</span>
+          <strong>350 ₽</strong>
+        </div>
+      </div>
+
+      <div class="menu-bar reveal">
+        <div class="tabs" role="tablist" aria-label="Разделы меню">
+          <button class="tab" role="tab" id="tab-coffee" aria-controls="panel-coffee" aria-selected="true" type="button">Кофе</button>
+          <button class="tab" role="tab" id="tab-other" aria-controls="panel-other" aria-selected="false" tabindex="-1" type="button">Не кофе</button>
+          <button class="tab" role="tab" id="tab-breakfast" aria-controls="panel-breakfast" aria-selected="false" tabindex="-1" type="button">Завтраки</button>
+          <button class="tab" role="tab" id="tab-desserts" aria-controls="panel-desserts" aria-selected="false" tabindex="-1" type="button">Десерты</button>
+        </div>
+        <p class="menu-hint">Цены в рублях · декабрь 2026</p>
+      </div>
+
+      <div class="menu-panel" id="panel-coffee" role="tabpanel" aria-labelledby="tab-coffee" tabindex="0">
+        <article class="dish"><div class="dish-head"><h3>Эспрессо</h3><span class="leader"></span><span class="price">180 ₽</span></div><p>Плотный шот из сезонной смеси: тёмный шоколад, карамель, миндаль.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Флэт уайт <span class="badge">хит</span></h3><span class="leader"></span><span class="price">280 ₽</span></div><p>Двойной эспрессо и бархатное молоко. Наш самый заказываемый напиток.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Капучино</h3><span class="leader"></span><span class="price">270 ₽</span></div><p>Классика с плотной пеной и ложкой какао по желанию.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Латте</h3><span class="leader"></span><span class="price">290 ₽</span></div><p>Мягкий и молочный. Отлично работает с сиропом на выбор.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Фильтр V60</h3><span class="leader"></span><span class="price">350 ₽</span></div><p>Эфиопия Гуджи: жасмин, персик, мёд. Завариваем при вас.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Раф ванильный</h3><span class="leader"></span><span class="price">320 ₽</span></div><p>Сливочный, с натуральной ванилью и щепоткой соли.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Колд брю</h3><span class="leader"></span><span class="price">330 ₽</span></div><p>12 часов холодной экстракции. Пьётся легко, бодрит честно.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Глясе</h3><span class="leader"></span><span class="price">320 ₽</span></div><p>Эспрессо, мороженое и немного апельсиновой цедры.</p></article>
+      </div>
+
+      <div class="menu-panel" id="panel-other" role="tabpanel" aria-labelledby="tab-other" tabindex="0" hidden>
+        <article class="dish"><div class="dish-head"><h3>Матча-латте</h3><span class="leader"></span><span class="price">320 ₽</span></div><p>Церемониальная матча и молоко на выбор: коровье, овсяное или миндальное.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Какао</h3><span class="leader"></span><span class="price">280 ₽</span></div><p>Настоящий шоколад, а не порошок. С маршмеллоу.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Облепиховый чай <span class="badge">хит</span></h3><span class="leader"></span><span class="price">390 ₽</span></div><p>Чайник на двоих: облепиха, апельсин, мёд и тимьян.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Лимонад «Базилик-лайм»</h3><span class="leader"></span><span class="price">290 ₽</span></div><p>Свежий, кислый, с лёгкой горчинкой базилика.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Апельсиновый фреш</h3><span class="leader"></span><span class="price">320 ₽</span></div><p>350 мл чистого солнца. Выжимаем при заказе.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Пряный яблочный пунш</h3><span class="leader"></span><span class="price">280 ₽</span></div><p>Яблоко, корица, гвоздика. Безалкогольный и согревающий.</p></article>
+      </div>
+
+      <div class="menu-panel" id="panel-breakfast" role="tabpanel" aria-labelledby="tab-breakfast" tabindex="0" hidden>
+        <article class="dish"><div class="dish-head"><h3>Сырники с вишней <span class="badge">хит</span></h3><span class="leader"></span><span class="price">420 ₽</span></div><p>Тёплые, с вишнёвым соусом и сметаной. Готовим на заказ.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Авокадо-тост с яйцом пашот</h3><span class="leader"></span><span class="price">490 ₽</span></div><p>На ремесленном хлебе, с томатами и семенами.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Омлет с томатами и фетой</h3><span class="leader"></span><span class="price">450 ₽</span></div><p>Три яйца, сливочный омлет, зелень и хрустящий тост.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Гранола с йогуртом</h3><span class="leader"></span><span class="price">380 ₽</span></div><p>Домашняя гранола, сезонные фрукты, мёд.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Круассан-сэндвич с индейкой</h3><span class="leader"></span><span class="price">410 ₽</span></div><p>Сыр, горчичный соус, свежий огурец.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Каша на кокосовом молоке</h3><span class="leader"></span><span class="price">340 ₽</span></div><p>Овсянка с карамелизированным бананом и орехами.</p></article>
+      </div>
+
+      <div class="menu-panel" id="panel-desserts" role="tabpanel" aria-labelledby="tab-desserts" tabindex="0" hidden>
+        <article class="dish"><div class="dish-head"><h3>Круассан классический</h3><span class="leader"></span><span class="price">220 ₽</span></div><p>Слоёный, хрустящий, с маслом. Печём дважды в день.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Синнабон <span class="badge">хит</span></h3><span class="leader"></span><span class="price">260 ₽</span></div><p>С корицей и сливочным сыром. Лучше брать тёплым.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Брауни</h3><span class="leader"></span><span class="price">290 ₽</span></div><p>Плотный, влажный, с солёной карамелью.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Чизкейк «Нью-Йорк»</h3><span class="leader"></span><span class="price">340 ₽</span></div><p>Сливочный, на песочной основе.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Тарт с лимоном</h3><span class="leader"></span><span class="price">320 ₽</span></div><p>Кисло-сладкий, с итальянской меренгой.</p></article>
+        <article class="dish"><div class="dish-head"><h3>Кокосовый тарт</h3><span class="leader"></span><span class="price">300 ₽</span></div><p>Шоколадный ганаш и кокосовая стружка.</p></article>
+      </div>
+
+      <p class="menu-note">Альтернативное молоко — +50 ₽ · Свой стакан — −20 ₽ · Любой напиток сделаем с собой</p>
+    </div>
+  </section>
+
+  <section class="ritual" id="ritual">
+    <div class="container ritual-grid">
+      <div class="ritual-intro reveal">
+        <p class="section-label">03 — Ритуал</p>
+        <h2>Хороший кофе — это про детали</h2>
+        <p>Мы верим, что вкус складывается из мелочей: свежего зерна, точного помола и времени, которое вы готовы уделить чашке.</p>
+        <blockquote>«Мы не торопим кофе. И вас тоже».</blockquote>
+      </div>
+      <ol class="steps">
+        <li class="reveal">
+          <span class="step-num">01</span>
+          <div><h3>Зерно</h3><p>Выбираем микролоты и обжариваем под конкретный способ заваривания: фильтр, эспрессо или колд брю.</p></div>
+        </li>
+        <li class="reveal" data-delay="1">
+          <span class="step-num">02</span>
+          <div><h3>Помол</h3><p>Настраиваем мельницу несколько раз в день: зерно и влажность меняются, а вместе с ними — рецепт.</p></div>
+        </li>
+        <li class="reveal" data-delay="2">
+          <span class="step-num">03</span>
+          <div><h3>Чашка</h3><p>Взвешиваем каждый шот и каждую порцию воды. Никаких «на глаз» — только точность и вкус.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section gallery" id="space">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-label">04 — Атмосфера</p>
+        <h2>Место, куда хочется возвращаться</h2>
+        <p class="section-lead">Тёплый свет, дерево, растения и запах свежей выпечки. Заходите просто так — даже если «только на минуту».</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="tile reveal">
+          <svg viewBox="0 0 600 440" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Латте-арт в чашке">
+            <rect width="600" height="440" fill="#E7D6BE"/>
+            <circle cx="300" cy="225" r="178" fill="#D8C1A3" opacity=".55"/>
+            <circle cx="300" cy="214" r="170" fill="#F7EFE2"/>
+            <circle cx="300" cy="214" r="128" fill="#FBF6EC"/>
+            <circle cx="300" cy="214" r="112" fill="#6A4227"/>
+            <circle cx="300" cy="214" r="112" fill="none" stroke="#8B5A36" stroke-width="8" opacity=".55"/>
+            <g fill="#F3E3C9" opacity=".96">
+              <path d="M300 142v168" stroke="#F3E3C9" stroke-width="7" stroke-linecap="round"/>
+              <path d="M300 160c-30-10-50-28-55-50 25 8 47 24 55 50Z"/>
+              <path d="M300 160c30-10 50-28 55-50-25 8-47 24-55 50Z"/>
+              <path d="M300 195c-26-8-44-24-49-44 23 6 43 20 49 44Z"/>
+              <path d="M300 195c26-8 44-24 49-44-23 6-43 20-49 44Z"/>
+              <path d="M300 228c-22-7-37-20-42-37 20 5 36 17 42 37Z"/>
+              <path d="M300 228c22-7 37-20 42-37-20 5-36 17-42 37Z"/>
+              <path d="M300 258c-17-5-29-16-33-29 16 4 28 13 33 29Z"/>
+              <path d="M300 258c17-5 29-16 33-29-16 4-28 13-33 29Z"/>
+              <path d="M300 286c-11-4-19-11-22-20 10 3 18 9 22 20Z"/>
+              <path d="M300 286c11-4 19-11 22-20-10 3-18 9-22 20Z"/>
+              <path d="M300 142c-8-14-22-18-30-12-7 6-5 18 5 24 9 6 19 12 25 20 6-8 16-14 25-20 10-6 12-18 5-24-8-6-22-2-30 12Z"/>
+            </g>
+            <g transform="rotate(18 470 340)">
+              <ellipse cx="470" cy="340" rx="20" ry="11" fill="#FBF6EC"/>
+              <ellipse cx="470" cy="340" rx="13" ry="6" fill="#DCC7AB"/>
+              <rect x="487" y="336" width="66" height="7" rx="3.5" fill="#FBF6EC"/>
+            </g>
+            <g fill="#7A4526">
+              <g transform="translate(92 96) rotate(-20)"><ellipse rx="13" ry="18"/><path d="M0-14c4 9 4 19 0 28" stroke="#E8D8C0" stroke-width="1.8" fill="none"/></g>
+              <g transform="translate(520 92) rotate(30)"><ellipse rx="12" ry="17"/><path d="M0-13c4 8 4 18 0 26" stroke="#E8D8C0" stroke-width="1.8" fill="none"/></g>
+            </g>
+          </svg>
+          <figcaption><span>01</span> Латте-арт</figcaption>
+        </figure>
+
+        <figure class="tile reveal" data-delay="1">
+          <svg viewBox="0 0 600 440" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Свежие синнабоны на пергаменте">
+            <rect width="600" height="440" fill="#E8D5BC"/>
+            <g transform="rotate(-3 300 230)">
+              <rect x="88" y="96" width="424" height="292" rx="8" fill="#F7EFE2"/>
+              <path d="M88 96l34 34M512 96l-34 34M88 388l34-34M512 388l-34-34" stroke="#E2D2BC" stroke-width="2"/>
+              <g transform="translate(232 208)">
+                <ellipse cx="0" cy="72" rx="94" ry="22" fill="#C9AE8C" opacity=".45"/>
+                <circle r="86" fill="#D99A52"/>
+                <circle r="72" fill="#E3AC68"/>
+                <path d="M0-58c32 0 58 26 58 58S32 58 0 58-58 32-58 0-32-58 0-58Zm0 20c-21 0-38 17-38 38s17 38 38 38 38-17 38-38S21-38 0-38Zm0 19c-10 0-19 9-19 19s9 19 19 19 19-9 19-19-9-19-19-19Z" fill="#B87A34" opacity=".6"/>
+                <path d="M-60-18c8-22 26-38 48-44M42-48c14 8 24 20 30 34" fill="none" stroke="#F5D9AE" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+              </g>
+              <g transform="translate(378 260) scale(.82)">
+                <ellipse cx="0" cy="72" rx="94" ry="22" fill="#C9AE8C" opacity=".45"/>
+                <circle r="86" fill="#D99A52"/>
+                <circle r="72" fill="#E3AC68"/>
+                <path d="M0-58c32 0 58 26 58 58S32 58 0 58-58 32-58 0-32-58 0-58Zm0 20c-21 0-38 17-38 38s17 38 38 38 38-17 38-38S21-38 0-38Zm0 19c-10 0-19 9-19 19s9 19 19 19 19-9 19-19-9-19-19-19Z" fill="#B87A34" opacity=".6"/>
+                <path d="M-60-18c8-22 26-38 48-44M42-48c14 8 24 20 30 34" fill="none" stroke="#F5D9AE" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+              </g>
+              <g fill="#B87A34" opacity=".6">
+                <circle cx="152" cy="340" r="3"/><circle cx="460" cy="156" r="2.5"/><circle cx="440" cy="352" r="2"/><circle cx="180" cy="140" r="2"/>
+              </g>
+            </g>
+          </svg>
+          <figcaption><span>02</span> Выпечка из печи</figcaption>
+        </figure>
+
+        <figure class="tile reveal">
+          <svg viewBox="0 0 600 440" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Столик у окна с чашкой кофе и растением">
+            <rect width="600" height="440" fill="#DDE0D2"/>
+            <rect x="330" y="26" width="252" height="276" fill="#BFD3D8" stroke="#F7F1E6" stroke-width="12"/>
+            <path d="M456 26v276M330 164h252" stroke="#F7F1E6" stroke-width="8"/>
+            <path d="M318 288l-150 66h420l68-66z" fill="#F4D79E" opacity=".35"/>
+            <rect y="330" width="600" height="110" fill="#CBB79A"/>
+            <path d="M0 330h600" stroke="#B79F80" stroke-width="3"/>
+            <ellipse cx="382" cy="354" rx="132" ry="20" fill="#8A6A4B" opacity=".25"/>
+            <rect x="268" y="298" width="234" height="18" rx="6" fill="#8A6A4B"/>
+            <rect x="288" y="316" width="12" height="102" fill="#6E5239"/>
+            <rect x="470" y="316" width="12" height="102" fill="#6E5239"/>
+            <ellipse cx="350" cy="296" rx="30" ry="7" fill="#F7EFE2"/>
+            <path d="M326 268h48v18c0 10-8 18-18 18h-12c-10 0-18-8-18-18z" fill="#F7EFE2"/>
+            <ellipse cx="350" cy="268" rx="24" ry="6" fill="#6A4227"/>
+            <path d="M410 296l42-6 14 8-42 6z" fill="#B5623A"/>
+            <g transform="translate(146 330)">
+              <path d="M-40 40h80l-10 60h-60z" fill="#B5623A"/>
+              <path d="M0 40C-4-10-20-40-46-56c26 2 44 22 50 52 2-34 14-60 38-76-6 28-16 56-30 80Z" fill="#5E734F"/>
+              <path d="M4 42c14-26 30-44 54-54-10 22-24 42-42 54Z" fill="#73895F"/>
+            </g>
+            <g stroke="#8A6A4B" stroke-width="8" fill="none" stroke-linecap="round">
+              <path d="M520 296v104M562 296v104M520 338h42"/>
+            </g>
+          </svg>
+          <figcaption><span>03</span> Уголок у окна</figcaption>
+        </figure>
+
+        <figure class="tile reveal" data-delay="1">
+          <svg viewBox="0 0 600 440" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Кофейные зёрна и марка «Эфиопия Гуджи»">
+            <rect width="600" height="440" fill="#2A1C14"/>
+            <circle cx="300" cy="220" r="168" fill="none" stroke="#C07A3E" stroke-opacity=".25" stroke-dasharray="3 9"/>
+            <g fill="#B96F38">
+              <g transform="translate(86 102) rotate(-24)"><ellipse rx="16" ry="23"/><path d="M0-18c5 11 5 25 0 36" stroke="#F5EEE3" stroke-width="2" fill="none"/></g>
+              <g transform="translate(510 96) rotate(32)"><ellipse rx="15" ry="22"/><path d="M0-17c5 10 5 24 0 34" stroke="#F5EEE3" stroke-width="2" fill="none"/></g>
+              <g transform="translate(110 340) rotate(18)"><ellipse rx="14" ry="20"/><path d="M0-15c5 9 5 21 0 30" stroke="#F5EEE3" stroke-width="2" fill="none"/></g>
+              <g transform="translate(496 344) rotate(-30)"><ellipse rx="16" ry="23"/><path d="M0-18c5 11 5 25 0 36" stroke="#F5EEE3" stroke-width="2" fill="none"/></g>
+              <g transform="translate(66 218) rotate(52)"><ellipse rx="11" ry="16"/><path d="M0-12c4 8 4 16 0 24" stroke="#F5EEE3" stroke-width="1.6" fill="none"/></g>
+              <g transform="translate(536 218) rotate(-52)"><ellipse rx="11" ry="16"/><path d="M0-12c4 8 4 16 0 24" stroke="#F5EEE3" stroke-width="1.6" fill="none"/></g>
+            </g>
+            <g transform="translate(300 220)">
+              <circle r="86" fill="#F5EEE3"/>
+              <circle r="76" fill="none" stroke="#C07A3E" stroke-dasharray="2 5"/>
+              <text y="-20" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="3" fill="#B96F38">SINGLE ORIGIN</text>
+              <text y="10" text-anchor="middle" font-family="Prata, Georgia, serif" font-size="28" fill="#2A1C14">Гуджи</text>
+              <text y="30" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="8" font-weight="700" letter-spacing="2.5" fill="#7A6656">ETHIOPIA · 2026</text>
+              <path d="M-6 48v20M-16 58h20" stroke="#B96F38" stroke-width="1.5" stroke-linecap="round"/>
+            </g>
+          </svg>
+          <figcaption><span>04</span> Зерно недели</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <div class="reviews-head">
+        <div class="section-head reveal">
+          <p class="section-label">05 — Гости</p>
+          <h2>Что говорят гости</h2>
+        </div>
+        <div class="rating reveal" data-delay="1">
+          <strong>4,9</strong>
+          <div>
+            <div class="stars" aria-label="Оценка 4,9 из 5">
+              <svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg>
+            </div>
+            <p>1 240 отзывов на Яндекс Картах</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-grid">
+        <article class="review reveal">
+          <div class="stars" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+          <blockquote>«Лучший флэт уайт в районе. И, кажется, самый уютный подоконник в Москве».</blockquote>
+          <footer><span class="avatar">А</span><div><cite>Аня</cite><small>гость с 2019 года</small></div></footer>
+        </article>
+        <article class="review reveal" data-delay="1">
+          <div class="stars" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+          <blockquote>«Захожу каждое утро перед работой. Бариста уже знают, что я буду, и начинают готовить, как только я открываю дверь».</blockquote>
+          <footer><span class="avatar">М</span><div><cite>Максим</cite><small>живёт рядом</small></div></footer>
+        </article>
+        <article class="review reveal" data-delay="2">
+          <div class="stars" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+          <blockquote>«Сырники здесь — отдельный вид искусства. Прихожу за ними по выходным и никогда не ухожу без синнабона».</blockquote>
+          <footer><span class="avatar">Л</span><div><cite>Лиза</cite><small>гость с 2021 года</small></div></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contacts" id="contacts">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p class="section-label">06 — Контакты</p>
+        <h2>Забронируйте столик</h2>
+        <p class="section-lead">Оставьте заявку — перезвоним, подтвердим время и оставим место у окна. Или просто заходите: обычно у нас есть свободный столик.</p>
+        <ul class="contact-list">
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+            <span>Москва, ул. Покровка, 17<br><small>м. «Китай-город», 7 минут пешком</small></span>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
+            <span>Пн–Пт 8:00–22:00 · Сб–Вс 9:00–23:00<br><small>Кухня работает до закрытия</small></span>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+            <a href="tel:+74951201808">+7 (495) 120-18-08</a>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+            <a href="mailto:hello@zerno.coffee">hello@zerno.coffee</a>
+          </li>
+        </ul>
+        <div class="socials">
+          <a class="social" href="https://t.me/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg>Telegram</a>
+          <a class="social" href="https://vk.com/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-vk"/></svg>ВКонтакте</a>
+        </div>
+      </div>
+
+      <div class="booking-card reveal" id="booking" data-delay="1">
+        <h3>Бронь столика</h3>
+        <p>Заполните форму — это займёт меньше минуты.</p>
+        <form id="booking-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Имя</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Как вас зовут?" required>
+              <span class="error" data-error-for="name"></span>
+            </div>
+            <div class="field">
+              <label for="phone">Телефон</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+              <span class="error" data-error-for="phone"></span>
+            </div>
+            <div class="field">
+              <label for="date">Дата</label>
+              <input id="date" name="date" type="date" required>
+              <span class="error" data-error-for="date"></span>
+            </div>
+            <div class="field">
+              <label for="time">Время</label>
+              <select id="time" name="time" required>
+                <option value="">Выберите</option>
+                <option>08:00</option><option>08:30</option><option>09:00</option><option>09:30</option>
+                <option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option>
+                <option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option>
+                <option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option>
+                <option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option>
+                <option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option>
+                <option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option>
+              </select>
+              <span class="error" data-error-for="time"></span>
+            </div>
+            <div class="field field--full">
+              <label for="guests">Гостей</label>
+              <select id="guests" name="guests">
+                <option value="1">1 гость</option>
+                <option value="2" selected>2 гостя</option>
+                <option value="3">3 гостя</option>
+                <option value="4">4 гостя</option>
+                <option value="5">5 гостей</option>
+                <option value="6+">6 и больше</option>
+              </select>
+              <span class="error" data-error-for="guests"></span>
+            </div>
+          </div>
+          <button class="btn btn--dark form-submit" type="submit">
+            <span>Отправить заявку</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+          </button>
+          <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных. Для больших компаний позвоните нам.</p>
+        </form>
+
+        <div class="form-success" id="form-success" hidden>
+          <span class="success-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>
+          <h4>Спасибо, <span id="success-name">друг</span>!</h4>
+          <p id="success-text">Заявка принята. Перезвоним в течение 15 минут, чтобы подтвердить бронь.</p>
+          <button class="btn btn--outline" type="button" id="new-booking">Новая заявка</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="map-band" aria-label="Как нас найти">
+    <svg class="map-svg" viewBox="0 0 1440 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect width="1440" height="460" fill="#E9DFCE"/>
+      <g fill="#DED1BC">
+        <rect x="60" y="30" width="170" height="100" rx="8"/><rect x="300" y="20" width="190" height="120" rx="8"/>
+        <rect x="560" y="35" width="150" height="95" rx="8"/><rect x="820" y="20" width="220" height="120" rx="8"/>
+        <rect x="1140" y="30" width="210" height="105" rx="8"/><rect x="80" y="210" width="160" height="80" rx="8"/>
+        <rect x="330" y="210" width="180" height="75" rx="8"/><rect x="600" y="220" width="150" height="70" rx="8"/>
+        <rect x="860" y="205" width="210" height="90" rx="8"/><rect x="1180" y="210" width="170" height="80" rx="8"/>
+        <rect x="120" y="350" width="200" height="70" rx="8"/><rect x="420" y="350" width="160" height="70" rx="8"/>
+        <rect x="700" y="345" width="180" height="75" rx="8"/><rect x="1000" y="350" width="170" height="70" rx="8"/>
+      </g>
+      <g fill="none" stroke="#F7F1E6" stroke-width="30" stroke-linecap="round">
+        <path d="M-30 170C300 140 640 210 1470 150"/>
+        <path d="M-30 330C380 300 920 365 1470 305"/>
+        <path d="M250-20C270 150 230 300 270 480"/>
+        <path d="M760-20C740 160 800 320 760 480"/>
+        <path d="M1110-20C1090 160 1150 300 1130 480"/>
+      </g>
+      <g fill="none" stroke="#CDBBA0" stroke-width="1.5" stroke-dasharray="6 8">
+        <path d="M-30 170C300 140 640 210 1470 150"/>
+        <path d="M-30 330C380 300 920 365 1470 305"/>
+      </g>
+      <path d="M-20 410C300 390 600 440 900 420c200-13 400 10 560-5v45H-20Z" fill="#B9C7C2" opacity=".55"/>
+      <g fill="#9C8A74" font-family="Manrope, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.5">
+        <text x="430" y="156">ПОКРОВКА</text>
+        <text x="850" y="318">МАРОСЕЙКА</text>
+        <text x="1040" y="100">ЧИСТОПРУДНЫЙ БУЛЬВАР</text>
+      </g>
+      <g transform="translate(960 360)">
+        <circle r="17" fill="#B3402A"/>
+        <text y="4.5" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="13" font-weight="800" fill="#F5EEE3">М</text>
+      </g>
+      <text x="986" y="366" font-family="Manrope, Arial, sans-serif" font-size="11" font-weight="700" fill="#6B5A48">Китай-город</text>
+      <path d="M944 352c-70-12-120-50-176-92" stroke="#B5623A" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round" fill="none"/>
+      <g transform="translate(760 238)">
+        <circle class="pin-pulse" r="44" fill="#B5623A" opacity=".15"/>
+        <path d="M0 24C-24-4-34-18-34-34a34 34 0 1 1 68 0c0 16-10 30-34 58Z" fill="#2A1C14"/>
+        <circle cy="-34" r="11" fill="#F5EEE3"/>
+      </g>
+      <text x="700" y="304" text-anchor="middle" font-family="Prata, Georgia, serif" font-size="17" fill="#2A1C14">ЗЁРНО</text>
+    </svg>
+    <div class="map-card">
+      <p class="map-label">Мы здесь</p>
+      <h3>Покровка, 17</h3>
+      <p>7 минут от метро «Китай-город». Вход со двора — ищите полосатый навес.</p>
+      <a class="btn btn--dark btn--small" href="https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%9F%D0%BE%D0%BA%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%2C%2017" target="_blank" rel="noopener">Открыть в Яндекс Картах<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo" href="#top" aria-label="Зёрно — на главную">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 44 44" fill="none">
+              <circle cx="22" cy="22" r="21" stroke="currentColor" stroke-width="1.5"/>
+              <ellipse cx="22" cy="22" rx="8.4" ry="12.8" transform="rotate(35 22 22)" fill="currentColor"/>
+              <path d="M16.6 14.6c4.4 2.9 5.4 9.8 9.3 13.7" stroke="var(--espresso)" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="logo-text">ЗЁРНО<small>coffee &amp; bakery</small></span>
+        </a>
+        <p>Спешелти-кофейня на Покровке. Обжариваем, печём и наливаем с 2018 года.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#menu">Меню</a></li>
+          <li><a href="#space">Атмосфера</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="tel:+74951201808">+7 (495) 120-18-08</a></li>
+          <li><a href="mailto:hello@zerno.coffee">hello@zerno.coffee</a></li>
+          <li>Москва, Покровка, 17</li>
+          <li><a href="https://t.me/" target="_blank" rel="noopener">Telegram</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Часы работы</h4>
+        <ul>
+          <li>Пн–Пт · 8:00–22:00</li>
+          <li>Сб–Вс · 9:00–23:00</li>
+          <li>Кухня до закрытия</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> «Зёрно». Все права защищены.</span>
+      <span>Сделано с любовью к кофе</span>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="Наверх"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Зёрно",
+  "description": "Спешелти-кофейня на Покровке: своя обжарка, свежая выпечка и завтраки весь день.",
+  "telephone": "+7-495-120-18-08",
+  "priceRange": "₽₽",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ул. Покровка, 17",
+    "addressLocality": "Москва",
+    "addressCountry": "RU"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "22:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday"], "opens": "09:00", "closes": "23:00" }
+  ]
+}
+</script>
+</body>
+</html>
